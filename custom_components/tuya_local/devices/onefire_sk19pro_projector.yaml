@@ -28,7 +28,7 @@ entities:
           min: 0
           max: 100
   - entity: light
-    name: Ambient light
+    translation_key: ambient_light
     dps:
       - id: 52
         name: switch
