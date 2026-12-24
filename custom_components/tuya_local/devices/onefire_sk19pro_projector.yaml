@@ -160,6 +160,8 @@ entities:
             value: Scene 07
           - dps_val: 7
             value: Scene 08
+          - dps_val: 8
+            value: Static color
   - entity: select
     name: Projection scene
     icon: "mdi:filmstrip"
